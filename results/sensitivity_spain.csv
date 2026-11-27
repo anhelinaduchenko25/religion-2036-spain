@@ -1,0 +1,10 @@
+measure,scenario,est_2036,trend_ci_low,trend_ci_high,only_cohort_replacement
+believe,soft,57.5,55.0,59.9,65.1
+believe,base,55.6,53.0,58.1,63.4
+believe,strong,54.4,51.9,56.9,62.4
+belong,soft,48.4,46.1,50.8,60.0
+belong,base,46.4,44.1,48.8,58.2
+belong,strong,45.2,42.9,47.6,57.0
+practice,soft,12.9,12.0,13.8,16.3
+practice,base,12.1,11.3,13.0,15.4
+practice,strong,11.6,10.8,12.5,14.8
