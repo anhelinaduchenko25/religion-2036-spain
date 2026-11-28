@@ -20,7 +20,7 @@ Imagine a Spanish family lunch in 2036. Grandma still says grace. Her grandchild
 
 **What stays.** Belief fades more slowly than membership and attendance. Many Spaniards will still say "yes, there is something", while fewer will call themselves Catholic and far fewer will go to church. Our forecast has believing falling 12 points, belonging 16, and practice by half.
 
-![Share believing, belonging and practice by birth cohort and survey year](results/cohort_by_wave_spain.png)
+![Share believing, belonging and practice by birth cohort and survey year](../results/cohort_by_wave_spain.png)
 
 ## How sure are we?
 
