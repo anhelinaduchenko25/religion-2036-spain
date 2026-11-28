@@ -1,6 +1,6 @@
 # Spain in 2036: fewer believers, far fewer churchgoers
 
-*A one-page scenario based on EVS survey data, 1981-2017. DRAFT: edit in your own words.*
+*A one-page scenario based on EVS survey data, 1981-2017.*
 
 Imagine a Spanish family lunch in 2036. Grandma still says grace. Her grandchildren, in their twenties, politely wait. Most of them did not go to Mass last Sunday, and many would say they belong to no church at all. This is where our numbers point.
 
@@ -16,7 +16,7 @@ Imagine a Spanish family lunch in 2036. Grandma still says grace. Her grandchild
 
 **Generations.** In Spain, those born before 1938 believed in God at 90-96% in every survey. People born after 1977 are at 55-60%. Only about 1 in 7 young adults attends services monthly. As older generations leave and younger ones grow up, the country's average falls, even if nobody changes their mind.
 
-**Time.** People born in the late 1950s believed at 87% in 1981 and at 63% in 2017. So believing and belonging fade not only through replacement but also *inside* generations. Churchgoing is different: it is mostly about who is arriving, not who is changing. Weakening of the habit comes mainly from new generations.
+**Time.** People born between 1958 and 1967 believed at 87% in 1981 and at 63% in 2017. So believing and belonging fade not only through replacement but also *inside* generations. Churchgoing is different: it is mostly about who is arriving, not who is changing. Weakening of the habit comes mainly from new generations.
 
 **What stays.** Belief fades more slowly than membership and attendance. Many Spaniards will still say "yes, there is something", while fewer will call themselves Catholic and far fewer will go to church. Our forecast has believing falling 12 points, belonging 16, and practice by half.
 
