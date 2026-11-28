@@ -1,0 +1,8 @@
+# My forecast for Spain, 2036
+
+1. **Believing:** I think about 55% of Spaniards will still believe in God in 2036 (anywhere from 48% to 63%). Two things push it down: older, very religious people are gradually replaced by younger ones (about 5 points), and each generation also drifts away from belief over time (about 8 points).
+2. **Belonging:** I expect it to fall faster than belief, from 62.5% to about 46%. People keep a vague belief longer than they keep calling themselves members of a church, so the drift adds about 11 points here instead of 8.
+3. **Practice:** Going to services at least monthly is already rare (23% overall, and only 11-14% among the youngest). So the next drop will come mostly from the oldest group, where 55% still go, being replaced. I'd say 12-15%.
+4. **Where I disagree with the model:** When I tested it on 2017, it guessed too high for belief and belonging, so the real decline was faster than the model thinks, and the true 2036 numbers may be lower. But the youngest group (born 1988 or later) has stopped falling (58.1% in 2008, 57.9% in 2017), which may mean a floor around 55-58%. That group is small, so I treat it only as a hint. For practice the model guessed too low, and "nothing changes since 2008" was almost exactly right, so I would put practice a bit above the model's 12%.
+5. **Biggest risk:** I am stretching a straight line 19 years beyond the last survey (2017). The decline could slow down or even reverse, and the age structure of Spain in 2036 is only my assumption.
+6. **What I trust least:** Practice. The model missed it in the opposite direction from the other two, and the simple "no change" guess beat it.
