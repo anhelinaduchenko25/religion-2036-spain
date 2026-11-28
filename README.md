@@ -12,7 +12,7 @@ The data are NOT included (the licence forbids redistribution). Download the Sta
 ## Contents
 - `religion_spain_2036.ipynb`: code (recoding, cohort x wave tables, forecast, back-cast, sensitivity)
 - `results/`: tables (CSV) and chart (PNG)
-- `scenario.md`: one-page scenario for general readers
+- `scenario/scenario.md`: one-page scenario for general readers
 - `MY_FORECAST.md`: my own forecast (last commit)
 - `AI_log.md`: AI-use log (verbatim prompts); `AI_log_clean_format.docx`: tidied summary of the prompts, labelled as not verbatim
 
